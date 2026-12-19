@@ -1,4 +1,9 @@
-# Mi Presupuesto
+# Mi Presupuesto | Personal Budget Manager
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**English overview:** A full-stack academic project for personal expense tracking and monthly budgeting. It combines a layered .NET Web API with a React/TypeScript dashboard, SQL Server persistence, JWT authentication, xUnit unit tests and Docker-based local setup. Features include category budgets, spending alerts, reporting, and Excel import/export.
+
 
 Aplicación web completa para registrar y analizar gastos personales. El backend usa ASP.NET Core Web API, Entity Framework Core, SQL Server, JWT y una arquitectura por capas. El frontend usa React, TypeScript, Vite y Recharts, con un diseño adaptable a computadoras y celulares.
 
